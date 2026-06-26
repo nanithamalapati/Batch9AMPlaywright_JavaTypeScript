@@ -1,0 +1,8 @@
+{
+  "XSearchBy" : "//select[@id='loc_code']",
+  "XSearchFor" : "//input[@id='loc_name']",
+  "XSearchButton" : "//input[@class='plainbtn' and @value='Search']",
+  "XReset" : "//input[@class='plainbtn' and @value='Reset']"
+
+
+}

@@ -1,0 +1,28 @@
+
+{
+    "URL" : "http://127.0.0.1/orangehrm-2.5.0.2/login.php" ,
+    "XUN" : "input[type = 'text']",
+    "XPW" : "input[type = 'password']",
+    "XSUB" : "input[type = 'Submit']",
+    "XALLCHECK" : "//input[@id='allCheck']",
+    "XPIM" : "//li[@id='pim']",
+    "XADD" : "//span[text()='Add Employee']",
+    "XEMPLIST" : "//span[text()='Employee List']",
+    "XEMPNAMELINK" : "//table[@class='data-table']/tbody/tr/td/a[1]",
+    "XFRAME" : "//iframe[@id='rightMenu']",
+    "XCOD" : "//input[@id='txtEmployeeId']",
+    "XLNAME" : "//input[@id='txtEmpLastName']",
+    "XFNAME" : "//input[@id='txtEmpFirstName']",
+    "XMNAME" : "//input[@id='txtEmpMiddleName']",
+    "XNNAME" : "//input[@id='txtEmpNickName']",   
+    "XUPLOAD" : "//input[@id='photofile']",
+    "XSAVE" : "//input[@id='btnEdit' and @value='Save']",
+    "XBACK" : "//input[@class='backbutton']",
+    "XSEARCH_BY" : "//select[@id='loc_code']",
+    "XSEARCH" : "//input[@id='loc_name']",
+    "XSEARCHBUTTON" : "//input[@value='Search']",
+    "XCHECKBOX" : "//table[@class='data-table']//tr/td/input[@onclick='doHandleAll()']",
+    "XDELETE" : "//input[@class='plainbtn' and @value='Delete']",
+    "XEDIT" : "//input[@id='btnEditPers' and @title='Edit']",
+    "XEDIT_SAVE" : "//input[@id='btnEditPers' and @title='Save']"
+}

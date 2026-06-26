@@ -1,0 +1,12 @@
+{
+    "XHomeLogo" : "//img[@width='266']",
+    "XEmpLogo" : "//img[@height='180']",
+    "XHomeText" : "//font[@size='3']",
+    "XUserText" : "//td[text()='Login Name : ']",
+    "XPasswordText" : "//td[text()='Password : ']",
+    "XUserName": "//input[@name='txtUserName']",
+    "XPassword" : "//input[@name='txtPassword']",
+    "XLogin" : "//input[@tabindex='3']",
+    "XOrangeHRMLink" : "//a"
+
+}

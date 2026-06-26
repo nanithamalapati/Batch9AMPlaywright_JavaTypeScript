@@ -1,0 +1,13 @@
+
+{
+  "XAddEmployeeLink" : "//a[text()='OrangeHRM']",
+  "XFrame" : "//iframe[@id='rightMenu']",
+  "XID" : "//input[@name='txtEmployeeId']",
+  "XLast" : "//input[@name='txtEmpLastName']",
+  "XFirst" : "//input[@name='txtEmpFirstName']",
+  "XMid" : "//input[@name='txtEmpMiddleName']",
+  "XNick" : "//input[@name='txtEmpNickName']",
+  "XPhoto" : "//input[@name='photofile']",
+  "XSave" : "//input[@value='Save']"
+
+}

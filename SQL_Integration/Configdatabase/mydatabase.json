@@ -1,0 +1,12 @@
+
+{
+    "dbdata":
+    {
+        "hname": "localhost",
+        "pnumber": 5432,
+        "username": "postgres",
+        "password" : "admin",
+        "databasename": "EmployeeWorld"
+
+    }
+}

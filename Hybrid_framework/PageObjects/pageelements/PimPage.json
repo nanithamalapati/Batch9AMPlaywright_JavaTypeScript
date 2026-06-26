@@ -1,0 +1,7 @@
+{
+  "XAfterLoginLogo" : "//div[@id='companyLogoHeader']",
+  "XAfterLoginText" : "//li[text()='Welcome selenium']",
+  "XPIM" : "//li[@id='pim']",
+  "XADD" : "//span[text()='Add Employee']"
+
+}

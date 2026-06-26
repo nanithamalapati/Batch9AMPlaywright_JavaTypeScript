@@ -1,0 +1,7 @@
+
+{
+  "XReviewLink" : "//a[text()='OrangeHRM']",
+  "XFrame" : "//iframe[@id='rightMenu']",
+  "XBack" : "//input[@value='Back']"
+
+}
